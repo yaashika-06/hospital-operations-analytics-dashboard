@@ -1,0 +1,7 @@
+Date,Hospital_Branch,Department,Admissions,Bed_Occupancy,ICU_Usage,Doctors_On_Duty,Avg_Length_of_Stay,Readmission_Rate,Cost_per_Discharge,Emergency_Cases
+2025-01-01,Chennai,Cardiology,45,78,65,12,4.5,8,32000,15
+2025-01-01,Chennai,Orthopedics,38,70,40,10,3.8,6,25000,10
+2025-01-01,Bangalore,Emergency,80,90,85,18,2.1,12,15000,60
+2025-01-02,Chennai,Pediatrics,30,60,20,8,3.0,5,18000,8
+2025-01-02,Bangalore,Oncology,25,75,55,9,6.2,10,40000,5
+2025-01-02,Hyderabad,General Medicine,50,82,45,14,4.0,7,22000,20
